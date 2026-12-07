@@ -4,16 +4,8 @@ crash-reports/
 *.log
 *.log.gz
 
-# ---- 世界存档与运行期数据 ----
-# 世界存档体积大且高频变动,不适合进 Git,迁移时需单独拷贝 world/
-world/
-data/
-patchouli_books/
-CustomSkinLoader/
-
-# ---- 可再生缓存 ----
-usercache.json
-usernamecache.json
+# ---- 运行期锁文件(仅在服务器运行时存在,无需入库) ----
+world/session.lock
 
 # ---- 操作系统 / 编辑器杂物 ----
 .DS_Store
