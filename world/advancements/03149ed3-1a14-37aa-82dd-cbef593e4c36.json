@@ -14,15 +14,23 @@
   "minecraft:adventure/adventuring_time": {
     "criteria": {
       "minecraft:badlands": "2026-12-07 00:27:43 +0800",
+      "minecraft:savanna_plateau": "2026-12-08 21:21:00 +0800",
       "minecraft:beach": "2026-12-06 04:30:30 +0800",
-      "minecraft:desert": "2026-12-03 23:00:56 +0800",
+      "minecraft:dark_forest": "2026-12-08 23:14:27 +0800",
       "minecraft:forest": "2026-12-03 20:30:27 +0800",
       "minecraft:sparse_jungle": "2026-12-03 22:47:42 +0800",
-      "minecraft:jungle": "2026-12-03 22:59:53 +0800",
       "minecraft:river": "2026-12-03 20:30:19 +0800",
+      "minecraft:stony_shore": "2026-12-08 23:06:04 +0800",
       "minecraft:dripstone_caves": "2026-12-03 22:11:52 +0800",
+      "minecraft:old_growth_birch_forest": "2026-12-08 23:14:02 +0800",
+      "minecraft:desert": "2026-12-03 23:00:56 +0800",
+      "minecraft:jungle": "2026-12-03 22:59:53 +0800",
+      "minecraft:cherry_grove": "2026-12-08 22:49:49 +0800",
+      "minecraft:meadow": "2026-12-08 22:22:28 +0800",
+      "minecraft:birch_forest": "2026-12-08 23:13:27 +0800",
       "minecraft:savanna": "2026-12-04 00:00:26 +0800",
       "minecraft:wooded_badlands": "2026-12-06 02:09:28 +0800",
+      "minecraft:bamboo_jungle": "2026-12-08 22:46:48 +0800",
       "minecraft:plains": "2026-12-02 23:33:53 +0800"
     },
     "done": false
@@ -2473,7 +2481,8 @@
   "minecraft:husbandry/bred_all_animals": {
     "criteria": {
       "minecraft:cow": "2026-12-04 23:16:38 +0800",
-      "minecraft:chicken": "2026-12-06 03:19:33 +0800"
+      "minecraft:chicken": "2026-12-06 03:19:33 +0800",
+      "minecraft:mule": "2026-12-08 22:31:37 +0800"
     },
     "done": false
   },
@@ -3066,6 +3075,7 @@
   "goety:goety/craft_all_focus": {
     "criteria": {
       "item.goety.fire_breath_focus": "2026-12-05 02:00:38 +0800",
+      "item.goety.burrowing_focus": "2026-12-08 22:01:47 +0800",
       "item.goety.soul_bolt_focus": "2026-12-06 03:33:26 +0800",
       "item.goety.shocking_focus": "2026-12-05 01:58:24 +0800",
       "item.goety.launch_focus": "2026-12-05 22:53:45 +0800"
@@ -4548,9 +4558,27 @@
     },
     "done": false
   },
-  "minecraft:recipes/misc/magenta_dye_from_lilac": {
+  "kaleidoscope_cookery:iron_knife": {
     "criteria": {
-      "has_lilac": "2026-12-08 00:32:12 +0800"
+      "has_iron_knife": "2026-12-07 23:53:22 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:main/craft_knife": {
+    "criteria": {
+      "diamond_knife": "2026-12-07 23:53:22 +0800"
+    },
+    "done": true
+  },
+  "minecraft:story/follow_ender_eye": {
+    "criteria": {
+      "in_stronghold": "2026-12-07 23:56:56 +0800"
+    },
+    "done": true
+  },
+  "goety:goety/craft_black_iron_armor": {
+    "criteria": {
+      "boots": "2026-12-08 00:01:42 +0800"
     },
     "done": true
   },
@@ -4560,9 +4588,33 @@
     },
     "done": true
   },
-  "minecraft:end/dragon_egg": {
+  "travelersbackpack:recipes/misc/cow": {
     "criteria": {
-      "dragon_egg": "2026-12-08 00:29:00 +0800"
+      "has_milk_bucket": "2026-12-08 00:06:57 +0800"
+    },
+    "done": true
+  },
+  "travelersbackpack:custom_backpack": {
+    "criteria": {
+      "custom_backpack": "2026-12-08 00:07:20 +0800"
+    },
+    "done": true
+  },
+  "travelersbackpack:recipes/misc/cow_smithing": {
+    "criteria": {
+      "has_cow": "2026-12-08 00:07:20 +0800"
+    },
+    "done": true
+  },
+  "minecraft:end/root": {
+    "criteria": {
+      "entered_end": "2026-12-08 00:08:36 +0800"
+    },
+    "done": true
+  },
+  "minecraft:story/enter_the_end": {
+    "criteria": {
+      "entered_end": "2026-12-08 00:08:36 +0800"
     },
     "done": true
   },
@@ -4578,69 +4630,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/spruce_wood": {
-    "criteria": {
-      "has_log": "2026-12-08 00:32:08 +0800"
-    },
-    "done": true
-  },
-  "travelersbackpack:custom_backpack": {
-    "criteria": {
-      "custom_backpack": "2026-12-08 00:07:20 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:iron_knife": {
-    "criteria": {
-      "has_iron_knife": "2026-12-07 23:53:22 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/spruce_planks": {
-    "criteria": {
-      "has_logs": "2026-12-08 00:32:08 +0800"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/end_stone_brick_wall_from_end_stone_stonecutting": {
     "criteria": {
       "has_end_stone": "2026-12-08 00:09:09 +0800"
-    },
-    "done": true
-  },
-  "goety:goety/craft_black_iron_armor": {
-    "criteria": {
-      "boots": "2026-12-08 00:01:42 +0800"
-    },
-    "done": true
-  },
-  "minecraft:story/follow_ender_eye": {
-    "criteria": {
-      "in_stronghold": "2026-12-07 23:56:56 +0800"
-    },
-    "done": true
-  },
-  "minecraft:end/root": {
-    "criteria": {
-      "entered_end": "2026-12-08 00:08:36 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:main/craft_knife": {
-    "criteria": {
-      "diamond_knife": "2026-12-07 23:53:22 +0800"
-    },
-    "done": true
-  },
-  "travelersbackpack:recipes/misc/cow_smithing": {
-    "criteria": {
-      "has_cow": "2026-12-08 00:07:20 +0800"
-    },
-    "done": true
-  },
-  "travelersbackpack:recipes/misc/cow": {
-    "criteria": {
-      "has_milk_bucket": "2026-12-08 00:06:57 +0800"
     },
     "done": true
   },
@@ -4656,9 +4648,213 @@
     },
     "done": true
   },
-  "minecraft:story/enter_the_end": {
+  "minecraft:end/dragon_egg": {
     "criteria": {
-      "entered_end": "2026-12-08 00:08:36 +0800"
+      "dragon_egg": "2026-12-08 00:29:00 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_wood": {
+    "criteria": {
+      "has_log": "2026-12-08 00:32:08 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_planks": {
+    "criteria": {
+      "has_logs": "2026-12-08 00:32:08 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/magenta_dye_from_lilac": {
+    "criteria": {
+      "has_lilac": "2026-12-08 00:32:12 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_blackstone_brick_slab": {
+    "criteria": {
+      "has_the_recipe": "2026-12-08 23:03:23 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_brown_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-12-08 21:36:05 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/brown_carpet": {
+    "criteria": {
+      "has_the_recipe": "2026-12-08 21:36:08 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_smelting": {
+    "criteria": {
+      "has_golden_horse_armor": "2026-12-08 22:33:42 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_nugget_from_blasting": {
+    "criteria": {
+      "has_golden_horse_armor": "2026-12-08 22:33:42 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/magenta_dye_from_blue_red_pink": {
+    "criteria": {
+      "has_red_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:main/place_campfire": {
+    "criteria": {
+      "campfire": "2026-12-08 23:01:53 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_wood": {
+    "criteria": {
+      "has_log": "2026-12-08 23:01:17 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/gray_carpet": {
+    "criteria": {
+      "has_the_recipe": "2026-12-08 21:34:13 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_red_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/brown_candle": {
+    "criteria": {
+      "has_brown_dye": "2026-12-08 21:36:05 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_brown_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-12-08 21:36:05 +0800"
+    },
+    "done": true
+  },
+  "travelersbackpack:recipes/misc/spider_smithing": {
+    "criteria": {
+      "has_spider": "2026-12-08 21:40:32 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/redstone/stove_campfire": {
+    "criteria": {
+      "has_campfire": "2026-12-08 23:01:27 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_carpet": {
+    "criteria": {
+      "has_the_recipe": "2026-12-08 21:33:33 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_red_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/stove": {
+    "criteria": {
+      "has_campfire": "2026-12-08 23:01:27 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_red_wool": {
+    "criteria": {
+      "has_needed_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_planks": {
+    "criteria": {
+      "has_logs": "2026-12-08 23:01:17 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/purple_dye": {
+    "criteria": {
+      "has_red_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/orange_dye_from_red_yellow": {
+    "criteria": {
+      "has_red_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_candle": {
+    "criteria": {
+      "has_red_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "travelersbackpack:recipes/building_blocks/dye_red_sleeping_bag": {
+    "criteria": {
+      "has_needed_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dye_brown_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-12-08 21:36:05 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/brown_stained_glass_pane_from_glass_pane": {
+    "criteria": {
+      "has_brown_dye": "2026-12-08 21:36:05 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/red_lantern": {
+    "criteria": {
+      "has_red_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/shawarma_spit": {
+    "criteria": {
+      "has_campfire": "2026-12-08 23:01:27 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/red_stained_glass_pane_from_glass_pane": {
+    "criteria": {
+      "has_red_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_red_white_dye": {
+    "criteria": {
+      "has_red_dye": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/magenta_dye_from_blue_red_white_dye": {
+    "criteria": {
+      "has_rose_red": "2026-12-08 21:33:29 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/onion": {
+    "criteria": {
+      "has_onion_crate": "2026-12-08 21:49:11 +0800"
     },
     "done": true
   },
