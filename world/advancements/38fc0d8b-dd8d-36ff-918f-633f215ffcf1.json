@@ -591,6 +591,7 @@
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
       "minecraft:skeleton": "2026-12-03 22:12:18 +0800",
+      "minecraft:phantom": "2026-12-12 18:59:34 +0800",
       "minecraft:breeze": "2026-12-07 20:57:13 +0800",
       "minecraft:spider": "2026-12-03 23:51:03 +0800",
       "minecraft:zombie": "2026-12-03 22:09:02 +0800"
@@ -2742,12 +2743,6 @@
     },
     "done": true
   },
-  "waystones:recipes/decorations/mossy_waystone_from_vines": {
-    "criteria": {
-      "has_waystone": "2026-12-11 00:31:59 +0800"
-    },
-    "done": true
-  },
   "minecraft:recipes/combat/golden_chestplate": {
     "criteria": {
       "has_gold_ingot": "2026-12-10 23:55:40 +0800"
@@ -2763,12 +2758,6 @@
   "farmersdelight:recipes/combat/golden_knife": {
     "criteria": {
       "has_gold_ingot": "2026-12-10 23:55:40 +0800"
-    },
-    "done": true
-  },
-  "waystones:recipes/decorations/mossy_waystone_from_moss_blocks": {
-    "criteria": {
-      "has_waystone": "2026-12-11 00:31:59 +0800"
     },
     "done": true
   },
@@ -2805,6 +2794,150 @@
   "minecraft:recipes/combat/golden_leggings": {
     "criteria": {
       "has_gold_ingot": "2026-12-10 23:55:40 +0800"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/mossy_waystone_from_vines": {
+    "criteria": {
+      "has_waystone": "2026-12-11 00:31:59 +0800"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/mossy_waystone_from_moss_blocks": {
+    "criteria": {
+      "has_waystone": "2026-12-11 00:31:59 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/fried_egg_from_smoking": {
+    "criteria": {
+      "fried_egg": "2026-12-12 00:09:49 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cake": {
+    "criteria": {
+      "has_egg": "2026-12-12 00:09:49 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/fried_egg_from_campfire_cooking": {
+    "criteria": {
+      "fried_egg": "2026-12-12 00:09:49 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/fried_rice": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-12 00:09:49 +0800"
+    },
+    "done": true
+  },
+  "travelersbackpack:recipes/misc/cake": {
+    "criteria": {
+      "has_egg": "2026-12-12 00:09:49 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/fried_egg": {
+    "criteria": {
+      "fried_egg": "2026-12-12 00:09:49 +0800"
+    },
+    "done": true
+  },
+  "goety:goety/craft_totem": {
+    "criteria": {
+      "totem_of_souls": "2026-12-12 12:30:28 +0800"
+    },
+    "done": true
+  },
+  "goety:goety/craft_all_focus": {
+    "criteria": {
+      "item.goety.flying_focus": "2026-12-12 12:30:29 +0800"
+    },
+    "done": false
+  },
+  "goety:goety/craft_all_robes": {
+    "criteria": {
+      "goety:wind_robe": "2026-12-12 12:30:30 +0800"
+    },
+    "done": false
+  },
+  "goety:goety/craft_wind_robe": {
+    "criteria": {
+      "wind_robe": "2026-12-12 12:30:30 +0800"
+    },
+    "done": true
+  },
+  "goety:goety/craft_dark_wand": {
+    "criteria": {
+      "dark_wand": "2026-12-12 12:30:32 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/fermented_spider_eye": {
+    "criteria": {
+      "has_spider_eye": "2026-12-13 00:28:50 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
+    "criteria": {
+      "has_chicken": "2026-12-13 11:54:42 +0800"
+    },
+    "done": true
+  },
+  "waystones:recipes/tools/twinbound_feather": {
+    "criteria": {
+      "has_feather": "2026-12-13 11:54:42 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-12-13 11:54:42 +0800"
+    },
+    "done": true
+  },
+  "goety:goety/craft_magic_emerald": {
+    "criteria": {
+      "magic_emerald": "2026-12-13 10:36:47 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/chicken_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-13 11:54:42 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_from_smelting_deepslate_redstone_ore": {
+    "criteria": {
+      "has_deepslate_redstone_ore": "2026-12-13 11:09:58 +0800"
+    },
+    "done": true
+  },
+  "travelersbackpack:recipes/misc/emerald": {
+    "criteria": {
+      "has_emerald": "2026-12-13 10:36:47 +0800"
+    },
+    "done": true
+  },
+  "travelersbackpack:recipes/misc/chicken": {
+    "criteria": {
+      "has_feather": "2026-12-13 11:54:42 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-12-13 11:54:42 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone_from_blasting_deepslate_redstone_ore": {
+    "criteria": {
+      "has_deepslate_redstone_ore": "2026-12-13 11:09:58 +0800"
     },
     "done": true
   },

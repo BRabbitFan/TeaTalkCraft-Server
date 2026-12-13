@@ -1,0 +1,4 @@
+#在玩家第一次加入游戏时是否给予其教程书。
+give_patchouli_book = true
+#不加载哪些模组的兼容模块，用于某个联动模组更新后与本模组不兼容、但暂时不想卸载它的情况。
+disabled_compat_modules = []
