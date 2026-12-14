@@ -4113,5 +4113,65 @@
     },
     "done": true
   },
+  "touhou_little_maid:maid_base/maid_farm": {
+    "criteria": {
+      "maid_event": "2026-12-14 20:04:51 +0800"
+    },
+    "done": true
+  },
+  "maid_restaurant:grant_book_on_first_join": {
+    "criteria": {
+      "tick": "2026-12-14 19:30:39 +0800"
+    },
+    "done": true
+  },
+  "maidtavern:recipes/misc/brewing_list": {
+    "criteria": {
+      "has_grape": "2026-12-14 20:01:53 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:favorability/maid_sleep": {
+    "criteria": {
+      "maid_event": "2026-12-14 19:31:50 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:grant_patchouli_book": {
+    "criteria": {
+      "tick": "2026-12-14 19:30:39 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:give_smart_slab": {
+    "criteria": {
+      "tick": "2026-12-14 19:30:39 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:favorability/maid_sit_joy": {
+    "criteria": {
+      "maid_event": "2026-12-14 19:55:21 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:base/change_maid_model": {
+    "criteria": {
+      "maid_event": "2026-12-14 19:37:52 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:maid_base/switch_task": {
+    "criteria": {
+      "maid_event": "2026-12-14 19:44:47 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_tavern:recipes/decorations/empty_glassware": {
+    "criteria": {
+      "has_glass_pane": "2026-12-14 19:30:39 +0800"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
