@@ -19,9 +19,8 @@
     "enabled": true,
     "icon": "touhou_little_maid:textures/gui/ai_chat/deepseek.png",
     "url": "https://api.deepseek.com/chat/completions",
-    "secret_key": "",
+    "secret_key": "sk-b3d143745b4b49fc96abe70708a78e6b",
     "headers": {},
-    "has_thinking_field": true,
     "models": [
       "deepseek-v4-flash",
       "deepseek-v4-pro"

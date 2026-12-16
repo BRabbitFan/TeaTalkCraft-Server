@@ -4113,27 +4113,9 @@
     },
     "done": true
   },
-  "touhou_little_maid:maid_base/maid_farm": {
-    "criteria": {
-      "maid_event": "2026-12-14 20:04:51 +0800"
-    },
-    "done": true
-  },
   "maid_restaurant:grant_book_on_first_join": {
     "criteria": {
       "tick": "2026-12-14 19:30:39 +0800"
-    },
-    "done": true
-  },
-  "maidtavern:recipes/misc/brewing_list": {
-    "criteria": {
-      "has_grape": "2026-12-14 20:01:53 +0800"
-    },
-    "done": true
-  },
-  "touhou_little_maid:favorability/maid_sleep": {
-    "criteria": {
-      "maid_event": "2026-12-14 19:31:50 +0800"
     },
     "done": true
   },
@@ -4149,9 +4131,15 @@
     },
     "done": true
   },
-  "touhou_little_maid:favorability/maid_sit_joy": {
+  "kaleidoscope_tavern:recipes/decorations/empty_glassware": {
     "criteria": {
-      "maid_event": "2026-12-14 19:55:21 +0800"
+      "has_glass_pane": "2026-12-14 19:30:39 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:favorability/maid_sleep": {
+    "criteria": {
+      "maid_event": "2026-12-14 19:31:50 +0800"
     },
     "done": true
   },
@@ -4167,9 +4155,51 @@
     },
     "done": true
   },
-  "kaleidoscope_tavern:recipes/decorations/empty_glassware": {
+  "touhou_little_maid:favorability/maid_sit_joy": {
     "criteria": {
-      "has_glass_pane": "2026-12-14 19:30:39 +0800"
+      "maid_event": "2026-12-14 19:55:21 +0800"
+    },
+    "done": true
+  },
+  "maidtavern:recipes/misc/brewing_list": {
+    "criteria": {
+      "has_grape": "2026-12-14 20:01:53 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:maid_base/maid_farm": {
+    "criteria": {
+      "maid_event": "2026-12-14 20:04:51 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_tavern:recipes/decorations/table": {
+    "criteria": {
+      "has_fence": "2026-12-15 23:01:56 +0800"
+    },
+    "done": true
+  },
+  "maidtavern:recipes/misc/storage_binding_tool": {
+    "criteria": {
+      "has_barrel": "2026-12-15 22:49:39 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/oak_cabinet": {
+    "criteria": {
+      "has_oak_trapdoor": "2026-12-16 00:01:35 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_tavern:recipes/decorations/pressing_tub": {
+    "criteria": {
+      "has_barrel": "2026-12-15 22:49:39 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_tavern:recipes/decorations/barrel": {
+    "criteria": {
+      "has_barrel": "2026-12-15 22:49:39 +0800"
     },
     "done": true
   },
