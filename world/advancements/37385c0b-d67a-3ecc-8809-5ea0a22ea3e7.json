@@ -1992,6 +1992,7 @@
   },
   "minecraft:husbandry/bred_all_animals": {
     "criteria": {
+      "minecraft:cat": "2026-12-18 08:56:06 +0800",
       "minecraft:cow": "2026-12-03 23:28:42 +0800",
       "minecraft:sheep": "2026-12-03 23:28:45 +0800"
     },
@@ -8769,6 +8770,18 @@
     },
     "done": true
   },
+  "goety:goety/find_blighted_shack": {
+    "criteria": {
+      "structure": "2026-12-16 09:37:10 +0800"
+    },
+    "done": true
+  },
+  "goety:goety/kill_a_crone": {
+    "criteria": {
+      "kill_a_crone": "2026-12-16 09:38:02 +0800"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/purple_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-16 10:36:56 +0800"
@@ -8781,105 +8794,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/bamboo_planks": {
-    "criteria": {
-      "has_the_recipe": "2026-12-16 15:20:49 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:steamer": {
-    "criteria": {
-      "use_steamer": "2026-12-16 15:22:53 +0800"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/light_blue_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-16 10:36:56 +0800"
-    },
-    "done": true
-  },
-  "goety:goety/find_blighted_shack": {
-    "criteria": {
-      "structure": "2026-12-16 09:37:10 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/bamboo_sign": {
-    "criteria": {
-      "has_planks": "2026-12-16 15:21:02 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/decorations/bamboo_tray": {
-    "criteria": {
-      "has_bamboo_trapdoor": "2026-12-16 15:20:53 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/decorations/chair_bamboo": {
-    "criteria": {
-      "has_fence": "2026-12-16 15:22:10 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/bamboo_door": {
-    "criteria": {
-      "has_planks": "2026-12-16 15:21:02 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/bamboo_fence": {
-    "criteria": {
-      "has_planks": "2026-12-16 15:21:02 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/bamboo_trapdoor": {
-    "criteria": {
-      "has_the_recipe": "2026-12-16 15:20:52 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:stockpot": {
-    "criteria": {
-      "place_stockpot_on_heat_source": "2026-12-16 15:10:53 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/decorations/cook_stool_bamboo": {
-    "criteria": {
-      "has_wood": "2026-12-16 15:22:10 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/decorations/table_bamboo": {
-    "criteria": {
-      "has_fence": "2026-12-16 15:22:10 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/bamboo_pressure_plate": {
-    "criteria": {
-      "has_planks": "2026-12-16 15:21:02 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/bamboo_cabinet": {
-    "criteria": {
-      "has_bamboo_trapdoor": "2026-12-16 15:20:53 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/bamboo_slab": {
-    "criteria": {
-      "has_planks": "2026-12-16 15:21:02 +0800"
-    },
-    "done": true
-  },
-  "goety:goety/kill_a_crone": {
-    "criteria": {
-      "kill_a_crone": "2026-12-16 09:38:02 +0800"
     },
     "done": true
   },
@@ -8895,6 +8812,66 @@
     },
     "done": true
   },
+  "kaleidoscope_cookery:stockpot": {
+    "criteria": {
+      "place_stockpot_on_heat_source": "2026-12-16 15:10:53 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_planks": {
+    "criteria": {
+      "has_the_recipe": "2026-12-16 15:20:49 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_trapdoor": {
+    "criteria": {
+      "has_the_recipe": "2026-12-16 15:20:52 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/bamboo_tray": {
+    "criteria": {
+      "has_bamboo_trapdoor": "2026-12-16 15:20:53 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/bamboo_cabinet": {
+    "criteria": {
+      "has_bamboo_trapdoor": "2026-12-16 15:20:53 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/bamboo_sign": {
+    "criteria": {
+      "has_planks": "2026-12-16 15:21:02 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_door": {
+    "criteria": {
+      "has_planks": "2026-12-16 15:21:02 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/bamboo_fence": {
+    "criteria": {
+      "has_planks": "2026-12-16 15:21:02 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-16 15:21:02 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_slab": {
+    "criteria": {
+      "has_planks": "2026-12-16 15:21:02 +0800"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/bamboo_button": {
     "criteria": {
       "has_planks": "2026-12-16 15:21:02 +0800"
@@ -8907,15 +8884,87 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/bamboo_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-16 15:21:02 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/chair_bamboo": {
+    "criteria": {
+      "has_fence": "2026-12-16 15:22:10 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/cook_stool_bamboo": {
+    "criteria": {
+      "has_wood": "2026-12-16 15:22:10 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/table_bamboo": {
+    "criteria": {
+      "has_fence": "2026-12-16 15:22:10 +0800"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/wheat": {
     "criteria": {
       "has_hay_block": "2026-12-16 15:22:33 +0800"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/bamboo_stairs": {
+  "kaleidoscope_cookery:steamer": {
     "criteria": {
-      "has_planks": "2026-12-16 15:21:02 +0800"
+      "use_steamer": "2026-12-16 15:22:53 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/end_rod": {
+    "criteria": {
+      "has_chorus_fruit_popped": "2026-12-17 17:33:46 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purpur_block": {
+    "criteria": {
+      "has_chorus_fruit_popped": "2026-12-17 17:33:46 +0800"
+    },
+    "done": true
+  },
+  "travelersbackpack:recipes/misc/iron_smithing": {
+    "criteria": {
+      "has_iron": "2026-12-17 22:23:34 +0800"
+    },
+    "done": true
+  },
+  "travelersbackpack:recipes/misc/sponge": {
+    "criteria": {
+      "has_sponge": "2026-12-17 22:23:55 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/bamboo_hanging_sign": {
+    "criteria": {
+      "has_stripped_logs": "2026-12-18 00:13:13 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:chopping_board": {
+    "criteria": {
+      "use_chopping_board": "2026-12-18 00:31:42 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:favorability/favorability_increased_max": {
+    "criteria": {
+      "maid_event": "2026-12-18 08:57:04 +0800"
+    },
+    "done": true
+  },
+  "goety:goety/craft_feline_amulet": {
+    "criteria": {
+      "feline_amulet": "2026-12-18 09:08:46 +0800"
     },
     "done": true
   },
