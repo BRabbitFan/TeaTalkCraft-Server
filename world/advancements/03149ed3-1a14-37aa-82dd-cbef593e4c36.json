@@ -5551,243 +5551,9 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/decorations/half_tatami_mat": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/building_blocks/straw_bale": {
-    "criteria": {
-      "has_straw": "2026-12-18 00:13:15 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/basket": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/building_blocks/tatami": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/tools/lead_from_straw": {
-    "criteria": {
-      "has_straw": "2026-12-18 00:13:15 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/bamboo_planks": {
-    "criteria": {
-      "has_logs": "2026-12-18 00:12:19 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/music_disc_5": {
-    "criteria": {
-      "has_disc_fragment_5": "2026-12-18 00:45:02 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/tools/steamer": {
-    "criteria": {
-      "has_bamboo": "2026-12-17 23:53:04 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/misc/canvas": {
-    "criteria": {
-      "has_straw": "2026-12-18 00:13:15 +0800"
-    },
-    "done": true
-  },
-  "touhou_little_maid:base/craft_chair": {
-    "criteria": {
-      "craft_chair": "2026-12-18 00:50:13 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/bamboo_sign": {
-    "criteria": {
-      "has_planks": "2026-12-18 00:15:38 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/misc/book_from_canvas": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/decorations/chair_bamboo": {
-    "criteria": {
-      "has_fence": "2026-12-18 00:12:19 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/bamboo_door": {
-    "criteria": {
-      "has_planks": "2026-12-18 00:15:38 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/bamboo_fence": {
-    "criteria": {
-      "has_planks": "2026-12-18 00:15:38 +0800"
-    },
-    "done": true
-  },
   "minecraft:recipes/misc/flower_banner_pattern": {
     "criteria": {
       "has_oxeye_daisy": "2026-12-17 23:26:29 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/food/raw_bamboo_tube_rice": {
-    "criteria": {
-      "has_bamboo": "2026-12-17 23:53:04 +0800"
-    },
-    "done": true
-  },
-  "touhou_little_maid:recipes/misc/chair": {
-    "criteria": {
-      "has_wool": "2026-12-18 00:49:44 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/bamboo_trapdoor": {
-    "criteria": {
-      "has_planks": "2026-12-18 00:15:38 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/decorations/cook_stool_bamboo": {
-    "criteria": {
-      "has_wood": "2026-12-18 00:12:19 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/canvas_sign": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_cookery:recipes/decorations/table_bamboo": {
-    "criteria": {
-      "has_fence": "2026-12-18 00:12:19 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/bamboo_pressure_plate": {
-    "criteria": {
-      "has_planks": "2026-12-18 00:15:38 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/building_blocks/packed_mud_from_straw": {
-    "criteria": {
-      "has_straw": "2026-12-18 00:13:15 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/painting_from_canvas": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/full_tatami_mat_from_halves": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_tavern:recipes/decorations/white_sofa": {
-    "criteria": {
-      "has_wool": "2026-12-18 00:49:44 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:main/use_cutting_board": {
-    "criteria": {
-      "cutting_board": "2026-12-18 00:13:15 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/hanging_canvas_sign": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_tavern:recipes/decorations/white_bar_stool": {
-    "criteria": {
-      "has_wool": "2026-12-18 00:49:44 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/bamboo_slab": {
-    "criteria": {
-      "has_planks": "2026-12-18 00:15:38 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/canvas_rug": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:main/harvest_straw": {
-    "criteria": {
-      "harvest_straw": "2026-12-18 00:13:15 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/scaffolding_from_canvas": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/bamboo_hanging_sign": {
-    "criteria": {
-      "has_stripped_logs": "2026-12-18 00:13:15 +0800"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/building_blocks/tatami_block_from_full": {
-    "criteria": {
-      "has_canvas": "2026-12-18 00:15:56 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/bamboo_button": {
-    "criteria": {
-      "has_planks": "2026-12-18 00:15:38 +0800"
-    },
-    "done": true
-  },
-  "kaleidoscope_tavern:recipes/decorations/brown_bar_stool": {
-    "criteria": {
-      "has_the_recipe": "2026-12-18 00:49:52 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/stick_from_bamboo_item": {
-    "criteria": {
-      "has_bamboo": "2026-12-17 23:53:04 +0800"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/bamboo_fence_gate": {
-    "criteria": {
-      "has_planks": "2026-12-18 00:15:38 +0800"
     },
     "done": true
   },
@@ -5797,9 +5563,27 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/bamboo_stairs": {
+  "kaleidoscope_tavern:recipes/decorations/stepladder": {
     "criteria": {
-      "has_planks": "2026-12-18 00:15:38 +0800"
+      "has_ladder": "2026-12-17 23:33:34 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/tools/steamer": {
+    "criteria": {
+      "has_bamboo": "2026-12-17 23:53:04 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/food/raw_bamboo_tube_rice": {
+    "criteria": {
+      "has_bamboo": "2026-12-17 23:53:04 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick_from_bamboo_item": {
+    "criteria": {
+      "has_bamboo": "2026-12-17 23:53:04 +0800"
     },
     "done": true
   },
@@ -5809,9 +5593,75 @@
     },
     "done": true
   },
-  "kaleidoscope_tavern:recipes/decorations/stepladder": {
+  "minecraft:recipes/decorations/scaffolding": {
     "criteria": {
-      "has_ladder": "2026-12-17 23:33:34 +0800"
+      "has_bamboo": "2026-12-17 23:53:04 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_planks": {
+    "criteria": {
+      "has_logs": "2026-12-18 00:12:19 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/chair_bamboo": {
+    "criteria": {
+      "has_fence": "2026-12-18 00:12:19 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/cook_stool_bamboo": {
+    "criteria": {
+      "has_wood": "2026-12-18 00:12:19 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_cookery:recipes/decorations/table_bamboo": {
+    "criteria": {
+      "has_fence": "2026-12-18 00:12:19 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/straw_bale": {
+    "criteria": {
+      "has_straw": "2026-12-18 00:13:15 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/tools/lead_from_straw": {
+    "criteria": {
+      "has_straw": "2026-12-18 00:13:15 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/misc/canvas": {
+    "criteria": {
+      "has_straw": "2026-12-18 00:13:15 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/packed_mud_from_straw": {
+    "criteria": {
+      "has_straw": "2026-12-18 00:13:15 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:main/use_cutting_board": {
+    "criteria": {
+      "cutting_board": "2026-12-18 00:13:15 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:main/harvest_straw": {
+    "criteria": {
+      "harvest_straw": "2026-12-18 00:13:15 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/bamboo_hanging_sign": {
+    "criteria": {
+      "has_stripped_logs": "2026-12-18 00:13:15 +0800"
     },
     "done": true
   },
@@ -5827,15 +5677,165 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/scaffolding": {
+  "minecraft:recipes/decorations/bamboo_sign": {
     "criteria": {
-      "has_bamboo": "2026-12-17 23:53:04 +0800"
+      "has_planks": "2026-12-18 00:15:38 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_door": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:15:38 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/bamboo_fence": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:15:38 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:15:38 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:15:38 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_slab": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:15:38 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_button": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:15:38 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/bamboo_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:15:38 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:15:38 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/half_tatami_mat": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/basket": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/tatami": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/misc/book_from_canvas": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/canvas_sign": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/painting_from_canvas": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/full_tatami_mat_from_halves": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/hanging_canvas_sign": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/canvas_rug": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/scaffolding_from_canvas": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/tatami_block_from_full": {
+    "criteria": {
+      "has_canvas": "2026-12-18 00:15:56 +0800"
     },
     "done": true
   },
   "farmersdelight:recipes/decorations/full_tatami_mat": {
     "criteria": {
       "has_canvas": "2026-12-18 00:15:56 +0800"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/music_disc_5": {
+    "criteria": {
+      "has_disc_fragment_5": "2026-12-18 00:45:02 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:recipes/misc/chair": {
+    "criteria": {
+      "has_wool": "2026-12-18 00:49:44 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_tavern:recipes/decorations/white_sofa": {
+    "criteria": {
+      "has_wool": "2026-12-18 00:49:44 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_tavern:recipes/decorations/white_bar_stool": {
+    "criteria": {
+      "has_wool": "2026-12-18 00:49:44 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_tavern:recipes/decorations/brown_bar_stool": {
+    "criteria": {
+      "has_the_recipe": "2026-12-18 00:49:52 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:base/craft_chair": {
+    "criteria": {
+      "craft_chair": "2026-12-18 00:50:13 +0800"
     },
     "done": true
   },
