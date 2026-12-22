@@ -8987,6 +8987,12 @@
     },
     "done": true
   },
+  "touhou_little_maid:maid_base/maid_feed_animal": {
+    "criteria": {
+      "maid_event": "2026-12-21 21:31:51 +0800"
+    },
+    "done": true
+  },
   "kaleidoscope_tavern:recipes/decorations/yellow_bar_stool": {
     "criteria": {
       "has_wool": "2026-12-21 22:03:35 +0800"
@@ -9005,12 +9011,6 @@
     },
     "done": true
   },
-  "kaleidoscope_tavern:recipes/decorations/string_lights_gray": {
-    "criteria": {
-      "has_dye": "2026-12-21 22:05:58 +0800"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/yellow_banner": {
     "criteria": {
       "has_yellow_wool": "2026-12-21 22:03:35 +0800"
@@ -9023,15 +9023,21 @@
     },
     "done": true
   },
-  "touhou_little_maid:maid_base/maid_feed_animal": {
-    "criteria": {
-      "maid_event": "2026-12-21 21:31:51 +0800"
-    },
-    "done": true
-  },
   "kaleidoscope_tavern:recipes/decorations/yellow_sofa": {
     "criteria": {
       "has_wool": "2026-12-21 22:03:35 +0800"
+    },
+    "done": true
+  },
+  "kaleidoscope_tavern:recipes/decorations/string_lights_gray": {
+    "criteria": {
+      "has_dye": "2026-12-21 22:05:58 +0800"
+    },
+    "done": true
+  },
+  "touhou_little_maid:maid_base/use_item_magnet_bauble": {
+    "criteria": {
+      "maid_event": "2026-12-22 14:06:45 +0800"
     },
     "done": true
   },
